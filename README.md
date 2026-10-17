@@ -6,7 +6,7 @@ cmux + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools. One script.
 
 ## What ships
 
-- **cmux** terminal (built on Ghostty) — font + Catppuccin Mocha theme via the Ghostty config it reads
+- **cmux** terminal (built on Ghostty) — font via the Ghostty config it reads; default system colours
 - **JetBrainsMono Nerd Font Mono** (for prompt glyphs)
 - **Starship** prompt — Catppuccin Mocha, segmented powerline style
 - **zsh + zinit** with async plugins:
@@ -31,7 +31,7 @@ chmod +x install.sh
 Then:
 
 1. `exec zsh`
-2. Restart cmux (or press ⌘⇧,) — it picks up the font and theme from the symlinked config.
+2. Restart cmux (or press ⌘⇧,) — it picks up the font from the symlinked config.
 
 No manual font picking: `install.sh` symlinks `dotfiles/ghostty-config` to
 `~/.config/ghostty/config` (cmux reads this first), which sets `JetBrainsMono Nerd Font Mono` (the name

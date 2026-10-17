@@ -51,7 +51,7 @@ Next:
   1. exec zsh                                          (reload shell)
   2. Restart cmux, or press Cmd-Shift-,                 (picks up font + theme)
 
-The Ghostty config (read by cmux) is symlinked, so the Nerd Font and Catppuccin Mocha theme
+The Ghostty config (read by cmux) is symlinked, so the Nerd Font
 are already set — no need to touch Settings.
 
 First zsh launch auto-installs zinit + plugins (async, takes a few seconds).
