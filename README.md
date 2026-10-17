@@ -1,12 +1,12 @@
 # Terminal aesthetic (macOS)
 
-Ghostty + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools. One script.
+cmux + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools. One script.
 
 ![Terminal preview](assets/screenshot.png)
 
 ## What ships
 
-- **Ghostty** terminal — pre-configured font + Catppuccin Mocha theme
+- **cmux** terminal (built on Ghostty) — font + Catppuccin Mocha theme via the Ghostty config it reads
 - **JetBrainsMono Nerd Font Mono** (for prompt glyphs)
 - **Starship** prompt — Catppuccin Mocha, segmented powerline style
 - **zsh + zinit** with async plugins:
@@ -19,6 +19,8 @@ Ghostty + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools. One scri
 
 ## Install
 
+Install [cmux](https://cmux.com) first, then:
+
 ```bash
 git clone <this-repo> ~/terminal-aesthetic
 cd ~/terminal-aesthetic
@@ -29,10 +31,10 @@ chmod +x install.sh
 Then:
 
 1. `exec zsh`
-2. Restart Ghostty — it picks up the font and theme from the symlinked config.
+2. Restart cmux (or press ⌘⇧,) — it picks up the font and theme from the symlinked config.
 
 No manual font picking: `install.sh` symlinks `dotfiles/ghostty-config` to
-`~/.config/ghostty/config`, which sets `JetBrainsMono Nerd Font Mono` (the name
+`~/.config/ghostty/config` (cmux reads this first), which sets `JetBrainsMono Nerd Font Mono` (the name
 Ghostty actually reports for the cask — verify with `ghostty +list-fonts`).
 
 ## Files
@@ -43,7 +45,7 @@ Ghostty actually reports for the cask — verify with `ghostty +list-fonts`).
 | `install.sh` | idempotent installer (brew + symlinks) |
 | `dotfiles/zshrc` | shell config + aliases + zinit bootstrap |
 | `dotfiles/starship.toml` | prompt theme |
-| `dotfiles/ghostty-config` | terminal font, theme, padding |
+| `dotfiles/ghostty-config` | cmux/Ghostty font, theme, padding |
 
 ## Uninstall
 

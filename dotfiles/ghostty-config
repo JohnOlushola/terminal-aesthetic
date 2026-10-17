@@ -1,4 +1,4 @@
-# ~/.config/ghostty/config — pairs with the Starship prompt in this repo.
+# ~/.config/ghostty/config — read by cmux (built on Ghostty). Pairs with the Starship prompt.
 
 # The Nerd Font supplies the powerline separators and glyphs the prompt draws.
 # Note the family is "…Nerd Font Mono" — that is the name Ghostty reports for

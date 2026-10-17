@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # macOS terminal aesthetic installer.
-# Ghostty + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools.
+# cmux + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools.
 # Idempotent — safe to re-run.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -49,9 +49,9 @@ cat <<'EOF'
 
 Next:
   1. exec zsh                                          (reload shell)
-  2. Restart Ghostty                                   (picks up font + theme)
+  2. Restart cmux, or press Cmd-Shift-,                 (picks up font + theme)
 
-The Ghostty config is symlinked, so the Nerd Font and Catppuccin Mocha theme
+The Ghostty config (read by cmux) is symlinked, so the Nerd Font and Catppuccin Mocha theme
 are already set — no need to touch Settings.
 
 First zsh launch auto-installs zinit + plugins (async, takes a few seconds).

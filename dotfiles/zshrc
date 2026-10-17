@@ -1,7 +1,8 @@
 # ~/.zshrc — terminal aesthetic baseline
-# Ghostty + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools
+# cmux + zsh + zinit + Starship (Catppuccin Mocha) + modern CLI tools
 
 export PATH="$HOME/.local/bin:$PATH"
+[ -x /opt/homebrew/bin/brew ] && eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # --- starship prompt ---------------------------------------------------------
 eval "$(starship init zsh)"
@@ -43,3 +44,6 @@ zinit wait lucid light-mode for \
         zsh-users/zsh-autosuggestions \
     blockf atpull'zinit creinstall -q .' \
         zsh-users/zsh-completions
+
+# --- machine-local extras (not in this repo) ---------------------------------
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local

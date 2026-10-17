@@ -13,5 +13,5 @@ brew "ripgrep"
 brew "gum"
 
 # Terminal + font
-cask "ghostty"
+# cmux (Ghostty-based) is the terminal; install it from cmux.com
 cask "font-jetbrains-mono-nerd-font"
